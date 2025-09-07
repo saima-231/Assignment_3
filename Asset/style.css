@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #e4e6e9;
+  line-height: 1.6;
+}
+
+header {
+  background: #b7d0f0;
+  text-align: center;
+  padding: 20px;
+  font-family: Verdana, sans-serif;
+  color: #222;
+}
+
+.container {
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+}
+
+.left {
+  flex: 3;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.left h3 {
+  font-family: "Trebuchet MS", sans-serif;
+  color: #2c3e50;
+}
+
+.profile-pic img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 15px 0;
+  object-fit: cover;
+}
+
+.left p {
+  font-family: "Arial", sans-serif;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.hobby h3 {
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+.hobby ul {
+  list-style-type: circle;
+  padding-left: 20px;
+  color: #555;
+}
+
+.food {
+  flex: 2;
+  background: #fdf5e6;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.food h3 {
+  color: #d35400;
+  margin-bottom: 10px;
+}
+
+.food ul {
+  list-style-type: square;
+  padding-left: 20px;
+  color: #8e44ad;
+  margin-bottom: 15px;
+}
+
+.food ol {
+  list-style-type: upper-roman;
+  padding-left: 20px;
+  color: #2980b9;
+}
+
+.sidebar {
+  flex: 1;
+  background: #f0d9ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.sidebar ul li {
+  margin-bottom: 8px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.sidebar a:hover {
+  color: #6c5ce7;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
